@@ -1,0 +1,11 @@
+# Core dependencies for ReAct Mobile Agent
+openai>=1.0.0
+
+# Optional dependencies for enhanced features
+# Uncomment the following lines if you need image processing capabilities
+# opencv-python>=4.8.0
+# numpy>=1.24.0
+
+# Note: Droidrun is included locally in the 'droidrun' folder
+# If you want to install droidrun separately via pip instead, uncomment below:
+# droidrun>=0.4.22
